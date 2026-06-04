@@ -1,0 +1,34 @@
+{
+  "type": "flex",
+  "altText": "ยืนยันตัวตนสำเร็จ",
+  "contents": {
+    "type": "bubble",
+    "body": {
+      "type": "box",
+      "layout": "vertical",
+      "spacing": "md",
+      "contents": [
+        { "type": "text", "text": "✅ ยืนยันตัวตนสำเร็จ", "weight": "bold", "size": "lg", "color": "#059669" },
+        {
+          "type": "text",
+          "text": "บัญชีของคุณพร้อมใช้งานแล้ว",
+          "wrap": true,
+          "size": "sm",
+          "color": "#64748b"
+        }
+      ]
+    },
+    "footer": {
+      "type": "box",
+      "layout": "vertical",
+      "contents": [
+        {
+          "type": "button",
+          "style": "primary",
+          "color": "#2563eb",
+          "action": { "type": "message", "label": "เริ่มซื้อขาย", "text": "ฉันต้องการซื้อขาย" }
+        }
+      ]
+    }
+  }
+}

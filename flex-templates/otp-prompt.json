@@ -1,0 +1,46 @@
+{
+  "type": "flex",
+  "altText": "กรอก OTP เพื่อยืนยันรายการ",
+  "contents": {
+    "type": "bubble",
+    "body": {
+      "type": "box",
+      "layout": "vertical",
+      "spacing": "md",
+      "contents": [
+        { "type": "text", "text": "🔐 ยืนยันด้วย OTP", "weight": "bold", "size": "lg" },
+        {
+          "type": "text",
+          "text": "ส่งรหัสไปยังเบอร์ของคุณแล้ว กรุณากรอกเพื่อยืนยันรายการ",
+          "wrap": true,
+          "size": "sm",
+          "color": "#64748b"
+        },
+        {
+          "type": "box",
+          "layout": "horizontal",
+          "contents": [
+            { "type": "text", "text": "Ref", "size": "sm", "color": "#64748b", "flex": 2 },
+            { "type": "text", "text": "ABC123", "size": "sm", "align": "end", "flex": 3 }
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "type": "box",
+      "layout": "vertical",
+      "contents": [
+        {
+          "type": "button",
+          "style": "primary",
+          "color": "#2563eb",
+          "action": {
+            "type": "uri",
+            "label": "กรอก OTP",
+            "uri": "https://liff.line.me/REPLACE_LIFF_ID/otp?ref=ABC123"
+          }
+        }
+      ]
+    }
+  }
+}

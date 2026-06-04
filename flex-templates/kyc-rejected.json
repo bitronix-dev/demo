@@ -1,0 +1,33 @@
+{
+  "type": "flex",
+  "altText": "ยืนยันตัวตนไม่ผ่าน",
+  "contents": {
+    "type": "bubble",
+    "body": {
+      "type": "box",
+      "layout": "vertical",
+      "spacing": "md",
+      "contents": [
+        { "type": "text", "text": "⚠️ ยืนยันตัวตนไม่ผ่าน", "weight": "bold", "size": "lg", "color": "#dc2626" },
+        { "type": "text", "text": "เหตุผล: เอกสารไม่ชัดเจน", "wrap": true, "size": "sm" },
+        { "type": "text", "text": "กรุณาส่งเอกสารใหม่อีกครั้ง", "wrap": true, "size": "sm", "color": "#64748b" }
+      ]
+    },
+    "footer": {
+      "type": "box",
+      "layout": "vertical",
+      "contents": [
+        {
+          "type": "button",
+          "style": "primary",
+          "color": "#2563eb",
+          "action": {
+            "type": "uri",
+            "label": "ส่งเอกสารใหม่",
+            "uri": "https://liff.line.me/REPLACE_LIFF_ID/kyc"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "type": "flex",
+  "altText": "ยินดีต้อนรับสู่ BITRONIX — เปิดบัญชีของคุณ",
+  "contents": {
+    "type": "bubble",
+    "hero": {
+      "type": "box",
+      "layout": "vertical",
+      "backgroundColor": "#2563eb",
+      "paddingAll": "20px",
+      "contents": [
+        { "type": "text", "text": "BITRONIX", "color": "#ffffff", "weight": "bold", "size": "xl" },
+        { "type": "text", "text": "Digital asset trading", "color": "#dbeafe", "size": "sm" }
+      ]
+    },
+    "body": {
+      "type": "box",
+      "layout": "vertical",
+      "spacing": "md",
+      "contents": [
+        { "type": "text", "text": "ยินดีต้อนรับ! 🎉", "weight": "bold", "size": "lg" },
+        {
+          "type": "text",
+          "text": "กดปุ่มด้านล่างเพื่อเปิดบัญชีและยืนยันตัวตน ใช้เวลาประมาณ 5 นาที",
+          "wrap": true,
+          "size": "sm",
+          "color": "#64748b"
+        }
+      ]
+    },
+    "footer": {
+      "type": "box",
+      "layout": "vertical",
+      "spacing": "sm",
+      "contents": [
+        {
+          "type": "button",
+          "style": "primary",
+          "color": "#2563eb",
+          "action": {
+            "type": "uri",
+            "label": "เปิดบัญชี",
+            "uri": "https://liff.line.me/REPLACE_LIFF_ID"
+          }
+        },
+        {
+          "type": "text",
+          "text": "การลงทุนมีความเสี่ยง โปรดศึกษาก่อนตัดสินใจ",
+          "size": "xxs",
+          "color": "#64748b",
+          "align": "center",
+          "wrap": true
+        }
+      ]
+    }
+  }
+}

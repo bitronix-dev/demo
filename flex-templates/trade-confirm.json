@@ -1,0 +1,62 @@
+{
+  "type": "flex",
+  "altText": "ยืนยันซื้อ USDT 0.005",
+  "contents": {
+    "type": "bubble",
+    "body": {
+      "type": "box",
+      "layout": "vertical",
+      "spacing": "md",
+      "contents": [
+        { "type": "text", "text": "ซื้อ USDT", "weight": "bold", "size": "lg", "color": "#059669" },
+        { "type": "separator" },
+        {
+          "type": "box",
+          "layout": "horizontal",
+          "contents": [
+            { "type": "text", "text": "จำนวน", "size": "sm", "color": "#64748b", "flex": 2 },
+            { "type": "text", "text": "0.005 USDT", "size": "sm", "align": "end", "flex": 3 }
+          ]
+        },
+        {
+          "type": "box",
+          "layout": "horizontal",
+          "contents": [
+            { "type": "text", "text": "ราคา", "size": "sm", "color": "#64748b", "flex": 2 },
+            { "type": "text", "text": "2,400,000 THB", "size": "sm", "align": "end", "flex": 3 }
+          ]
+        },
+        {
+          "type": "box",
+          "layout": "horizontal",
+          "contents": [
+            { "type": "text", "text": "รวม", "size": "sm", "color": "#64748b", "flex": 2 },
+            { "type": "text", "text": "12,000 THB", "size": "sm", "weight": "bold", "align": "end", "flex": 3 }
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "type": "box",
+      "layout": "horizontal",
+      "spacing": "sm",
+      "contents": [
+        {
+          "type": "button",
+          "style": "secondary",
+          "action": { "type": "postback", "label": "ยกเลิก", "data": "trade=cancel" }
+        },
+        {
+          "type": "button",
+          "style": "primary",
+          "color": "#2563eb",
+          "action": {
+            "type": "postback",
+            "label": "ยืนยัน",
+            "data": "trade=confirm&side=buy&asset=USDT&amount=0.005"
+          }
+        }
+      ]
+    }
+  }
+}

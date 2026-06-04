@@ -1,0 +1,59 @@
+{
+  "type": "flex",
+  "altText": "ซื้อ USDT สำเร็จ",
+  "contents": {
+    "type": "bubble",
+    "body": {
+      "type": "box",
+      "layout": "vertical",
+      "spacing": "md",
+      "contents": [
+        { "type": "text", "text": "✅ ซื้อสำเร็จ", "weight": "bold", "size": "lg", "color": "#059669" },
+        { "type": "separator" },
+        {
+          "type": "box",
+          "layout": "horizontal",
+          "contents": [
+            { "type": "text", "text": "Order", "size": "sm", "color": "#64748b", "flex": 2 },
+            { "type": "text", "text": "ord_demo", "size": "sm", "align": "end", "flex": 3 }
+          ]
+        },
+        {
+          "type": "box",
+          "layout": "horizontal",
+          "contents": [
+            { "type": "text", "text": "Asset", "size": "sm", "color": "#64748b", "flex": 2 },
+            { "type": "text", "text": "USDT", "size": "sm", "align": "end", "flex": 3 }
+          ]
+        },
+        {
+          "type": "box",
+          "layout": "horizontal",
+          "contents": [
+            { "type": "text", "text": "Amount", "size": "sm", "color": "#64748b", "flex": 2 },
+            { "type": "text", "text": "0.005 USDT", "size": "sm", "align": "end", "flex": 3 }
+          ]
+        },
+        {
+          "type": "box",
+          "layout": "horizontal",
+          "contents": [
+            { "type": "text", "text": "Total", "size": "sm", "color": "#64748b", "flex": 2 },
+            { "type": "text", "text": "12,000 THB", "size": "sm", "weight": "bold", "align": "end", "flex": 3 }
+          ]
+        }
+      ]
+    },
+    "footer": {
+      "type": "box",
+      "layout": "vertical",
+      "contents": [
+        {
+          "type": "button",
+          "style": "secondary",
+          "action": { "type": "message", "label": "ดูประวัติ", "text": "ประวัติการซื้อขาย" }
+        }
+      ]
+    }
+  }
+}

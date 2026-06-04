@@ -1,0 +1,22 @@
+node_modules/
+.next/
+out/
+.env*.local
+.DS_Store
+*.log
+.vercel
+
+# Build/QA render artifacts
+*.pdf
+slide-*.jpg
+fc-*.jpg
+fcv2-*.jpg
+qa*.jpg
+~$*
+
+# tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Office/LibreOffice lock + temp
+.~lock.*#
+*.tmp
